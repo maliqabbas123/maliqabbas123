@@ -1,150 +1,75 @@
-# 👋 Hi, I'm Abbas Ahmed
+# Hi, I'm Abbas Ahmed.
 
-### Full Stack Software Engineer • AI Builder • Backend Enthusiast
+**Full-Stack & AI Software Engineer**
 
-I build practical software at the intersection of **web development**, **backend systems**, and **AI workflows**.
+I help businesses and software teams build AI-powered applications, automate complex workflows, and deliver reliable software from requirements to deployment.
 
-[LinkedIn](https://www.linkedin.com/in/malikabbas123/) • [GitHub](https://github.com/maliqabbas123) • [Email](mailto:maliq.abbas123@gmail.com)
+Based in Lahore, Pakistan · Open to projects and remote opportunities.
 
----
+[**Portfolio**](https://abbas-ahmed.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/malikabbas123/) · [Email](mailto:maliq.abbas123@gmail.com)
 
-## 🚀 About Me
+## Selected work
 
-I'm a software engineer from Pakistan 🇵🇰 who enjoys turning complex product ideas into clean, usable, and maintainable systems.
+Two independently built and deployed applications that demonstrate how I approach business workflows, engineering decisions, and reliable delivery.
 
-I work across the stack — from frontend interfaces to backend APIs, databases, cloud deployments, and AI-powered workflows. Recently, my focus has been on building AI assistants, LangGraph workflows, finance/data systems, and full-stack products that solve real business problems.
+### DocFlow AI — Intelligent invoice processing
 
-I care about writing code that is not just working today, but understandable and scalable tomorrow.
+An invoice review application that brings source documents and extracted data together, helping reviewers identify discrepancies, correct records, match products, and approve data for CSV export.
 
----
+- Structured AI extraction with a separate browser-only sample mode.
+- Arithmetic validation, catalog matching, and human review before approval.
+- Request verification, usage limits, automated tests, and documented deployment procedures.
 
-## 🎯 Current Focus
+**Stack:** React, TypeScript, FastAPI, Gemini, Redis, Cloudflare Pages, Railway.
 
-- 🤖 Building AI agents and LLM-powered workflows
-- ⚙️ Designing backend systems with FastAPI, SQLAlchemy, and PostgreSQL
-- 🌐 Creating modern frontend experiences with React, Next.js, Vue, and Tailwind CSS
-- 🧠 Exploring LangGraph, LangChain, RAG, and AI reasoning flows
-- ☁️ Improving deployment, architecture, and developer workflows
+[Live demo](https://docflow-ai-8wc.pages.dev/) · [Case study](https://abbas-ahmed.pages.dev/work/docflow-ai/) · [Source code](https://github.com/maliqabbas123/docflow-ai)
 
----
+### FinSight AI — Financial intelligence
 
-## 🚀 Featured Projects
+A conversational financial analytics application that helps users explore financial performance, understand changes, and ask follow-up questions grounded in a reconciled ledger.
 
-### [SalesVision](https://github.com/maliqabbas123/SalesVision)
+- AI tool selection with bounded, read-only access to financial calculations.
+- Shared deterministic calculations for dashboards and conversational answers.
+- Traceable results, contextual follow-ups, automated integration tests, and public usage safeguards.
 
-Full-stack sales analytics dashboard built with Next.js, FastAPI, PostgreSQL, shadcn/ui, TanStack Query, Recharts, async SQLAlchemy, and Alembic.
+**Stack:** React, TypeScript, Cloudflare Workers, D1, Workers AI.
 
-**Highlights:**
-- KPI cards for revenue, orders, AOV, and active customers
-- Revenue trends with daily / weekly / monthly granularity
-- Category and product-level sales breakdowns
-- Recent orders table with pagination
-- Date range and category filters
-- Optional natural-language query endpoint powered by OpenAI
+[Live demo](https://finsight-ai.maliq-abbas123.workers.dev/) · [Case study](https://abbas-ahmed.pages.dev/work/finsight-ai/) · [Source code](https://github.com/maliqabbas123/finsight-ai)
 
-**Links:**
-- GitHub: https://github.com/maliqabbas123/SalesVision
+Both projects use synthetic business data. Their repositories and case studies document architecture, validation, operating limits, and how to explore the applications. Live AI features are subject to usage limits and provider availability.
 
-### [ShopGraphAI](https://github.com/maliqabbas123/ShopGraphAI)
+## Professional experience
 
-Stateful AI shopping assistant built with LangGraph, FastAPI, React, TypeScript, MongoDB, and Google Gemini.
+I have 2+ years of industry experience contributing to business software across financial analytics, intelligent document processing, and connected systems.
 
-**Highlights:**
-- Multi-turn conversational product search, comparison, and ordering
-- LangGraph-based agent with intent classification and deterministic routing
-- Dedicated search, comparison, and order subgraphs
-- Persistent conversation state for contextual follow-up actions
-- Full-stack FastAPI + React architecture
+- **Financial analytics:** Agentic workflows, accounting data integrations, query validation, and data synchronization.
+- **Document intelligence:** Structured extraction, product matching, review workflows, and background processing.
+- **Full-stack delivery:** Frontend applications, backend APIs, database design, migrations, integrations, and cloud deployments.
 
-**Links:**
-- GitHub: https://github.com/maliqabbas123/ShopGraphAI
+I've collaborated directly with technical and non-technical stakeholders across the United States, Australia, and Europe through requirements discussions, daily standups, progress updates, and weekly reporting.
 
-Most of my professional engineering work is inside private organization repositories, so I use public projects and case studies here to showcase my skills.
+Professional client code remains private. The independent projects above provide public examples of my engineering approach.
 
----
+## Technical expertise
 
-## 🛠️ Tech Stack
+| Area | Technologies |
+| --- | --- |
+| Frontend | React, Next.js, Vue.js, TypeScript, Tailwind CSS |
+| Backend & data | Python, FastAPI, Node.js, PostgreSQL, MongoDB, SQLAlchemy, Alembic, Redis |
+| AI engineering | LangGraph, LangChain, RAG, tool calling, structured extraction |
+| Cloud & deployment | Azure, Cloudflare, Docker, GitHub Actions |
 
-### Frontend
+## How I work
 
-`React` • `Next.js` • `Vue.js` • `TypeScript` • `JavaScript` • `Tailwind CSS` • `HTML` • `CSS`
+- Understand the business problem and clarify requirements before implementation.
+- Communicate progress, decisions, and trade-offs throughout delivery.
+- Validate critical workflows and document limitations rather than hide them.
+- Build maintainable software that can be understood and extended after delivery.
 
-### Backend
+## Let's work together
 
-`Python` • `FastAPI` • `Node.js` • `Express` • `REST APIs` • `Pydantic`
+I'm open to freelance projects, software development engagements, and remote engineering opportunities.
 
-### Databases & ORM
+If you're building a new product, improving an existing system, or automating a business workflow, I'd be happy to discuss what you're trying to achieve.
 
-`PostgreSQL` • `MongoDB` • `SQLAlchemy` • `Alembic` • `SQLModel`
-
-### AI / LLM Engineering
-
-`LangGraph` • `LangChain` • `RAG Chatbots` • `AI Agents` • `Prompt Engineering` • `LLM Workflows`
-
-### Tools & Cloud
-
-`Git` • `GitHub` • `Docker` • `Linux` • `Azure` • `GitHub Actions` • `VS Code`
-
----
-
-## 💡 Things I Enjoy Building
-
-- 📊 Sales analytics dashboards
-- 🤖 AI-powered business tools
-- 🌍 Full-stack SaaS-style products
-- 🧩 Backend APIs and data systems
-- 🛠️ Developer tooling and automation
-
----
-
-## 🧠 Engineering Philosophy
-
-> Simple systems scale.  
-> Thoughtful systems last.
-
-I like software that is practical, readable, and easy to evolve. Good engineering is not only about adding features — it's about making the next feature easier to build.
-
----
-
-## 📚 Currently Learning
-
-- System design and scalable architecture
-- Advanced backend engineering patterns
-- AI agent orchestration with LangGraph
-- Production-ready RAG systems
-- Cloud deployment and CI/CD workflows
-- Better ways to document and explain technical decisions
-
----
-
-## ⚡ Fun Facts
-
-- 🔹 I enjoy understanding how systems work under the hood
-- 🔹 I like turning messy workflows into clean user experiences
-- 🔹 I care about both backend architecture and frontend polish
-- 🔹 I learn best by building, breaking, debugging, and improving
-- 🔹 Currently excited about AI workflows, developer tools, and system design
-
----
-
-## 📈 GitHub Activity
-
-Some of my professional contributions are in private organization repositories, so public stats may not fully reflect my engineering activity.
-
-![Abbas's GitHub stats](https://github-readme-stats.vercel.app/api?username=maliqabbas123&show_icons=true&theme=github_dark&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=maliqabbas123&layout=compact&theme=github_dark&hide_border=true)
-
----
-
-## 🤝 Let's Connect
-
-I'm always open to learning, collaboration, and meaningful engineering conversations.
-
-- LinkedIn: https://www.linkedin.com/in/malikabbas123/
-- GitHub: https://github.com/maliqabbas123
-- Email: maliq.abbas123@gmail.com
-
----
-
-### 🚀 Always learning. Always building.
+[**Explore my portfolio**](https://abbas-ahmed.pages.dev/) · [Get in touch](mailto:maliq.abbas123@gmail.com)
