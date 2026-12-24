@@ -14,6 +14,8 @@ Two independently built and deployed applications that demonstrate how I approac
 
 ### DocFlow AI — Intelligent invoice processing
 
+<a href="https://abbas-ahmed.pages.dev/work/docflow-ai/"><img src="https://abbas-ahmed.pages.dev/images/docflow-review.jpg" alt="DocFlow AI invoice review workspace with a synthetic source PDF and extracted fields" width="540" /></a>
+
 An invoice review application that brings source documents and extracted data together, helping reviewers identify discrepancies, correct records, match products, and approve data for CSV export.
 
 - Structured AI extraction with a separate browser-only sample mode.
@@ -25,6 +27,8 @@ An invoice review application that brings source documents and extracted data to
 [Live demo](https://docflow-ai-8wc.pages.dev/) · [Case study](https://abbas-ahmed.pages.dev/work/docflow-ai/) · [Source code](https://github.com/maliqabbas123/docflow-ai)
 
 ### FinSight AI — Financial intelligence
+
+<a href="https://abbas-ahmed.pages.dev/work/finsight-ai/"><img src="https://abbas-ahmed.pages.dev/images/finsight-overview.jpg" alt="FinSight AI financial overview with synthetic ledger metrics and revenue charts" width="540" /></a>
 
 A conversational financial analytics application that helps users explore financial performance, understand changes, and ask follow-up questions grounded in a reconciled ledger.
 
